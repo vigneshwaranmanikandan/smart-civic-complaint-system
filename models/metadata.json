@@ -1,0 +1,41 @@
+{
+    "best_model": "Naive Bayes",
+    "categories": [
+        "Abandoned Vehicle",
+        "Blocked Driveway",
+        "Heat/Hot Water",
+        "Illegal Parking",
+        "Noise",
+        "Noise - Residential",
+        "Noise - Street/Sidewalk",
+        "Paint/Plaster",
+        "Plumbing",
+        "Unsanitary Condition"
+    ],
+    "agency_mapping": {
+        "Abandoned Vehicle": "New York City Police Department",
+        "Blocked Driveway": "New York City Police Department",
+        "Heat/Hot Water": "Department of Housing Preservation and Development",
+        "Illegal Parking": "New York City Police Department",
+        "Noise": "Department of Environmental Protection",
+        "Noise - Residential": "New York City Police Department",
+        "Noise - Street/Sidewalk": "New York City Police Department",
+        "Paint/Plaster": "Department of Housing Preservation and Development",
+        "Plumbing": "Department of Housing Preservation and Development",
+        "Unsanitary Condition": "Department of Housing Preservation and Development"
+    },
+    "metrics": {
+        "Naive Bayes": {
+            "Accuracy": 0.960340652918093,
+            "Precision": 0.929652034343512,
+            "Recall": 0.9205810962789798,
+            "F1 Score": 0.9233711211464085
+        },
+        "Logistic Regression": {
+            "Accuracy": 0.9269433080070134,
+            "Precision": 0.9319322405962149,
+            "Recall": 0.9484755947022785,
+            "F1 Score": 0.9162245979708968
+        }
+    }
+}
